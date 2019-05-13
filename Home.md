@@ -13,6 +13,4 @@ Documented but expect grammatical errors and lot of unneeded comments left throu
 
  Part of project for reading PPM from RX like Taranis X9D and to generate PPM back to trainer port. Cheap [simulator dongles](https://www.banggood.com/22-in-1-RC-Flight-Simulator-Cable-for-Realflight-G7-G6-G5-G4-p-950398.html?rmmds=search&cur_warehouse=CN) are based on the same STM32F103C8T6 with the same principle.
 
-![Taranis Pinout](https://raw.githubusercontent.com/freehelot/stm32f1_ppm_in/code_v1/images/JR_PINOUT.jpg)
 
-![](https://wiki.stm32duino.com/images/a/ae/Bluepillpinout.gif)
